@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "hyperion",
+  "version": "${version}",
+  "name": "Hyperion Performance Engine",
+  "description": "Unified standalone Minecraft 1.21.10 performance engine.",
+  "authors": ["Hyperion Team"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.hyperion.HyperionMod"
+    ],
+    "client": [
+      "dev.hyperion.client.HyperionClientMod"
+    ]
+  },
+  "mixins": [
+    "hyperion.mixins.json",
+    {
+      "config": "hyperion.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": "~1.21.10",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "sodium": ">=0.7.3",
+    "iris": ">=1.9.7"
+  }
+}
